@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#5b2ca6">
+  <title>Mi Universidad</title>
+  <link rel="manifest" href="/manifest.json">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div id="app">
+    <header class="app-header">
+      <button id="menu-toggle" aria-label="Abrir menú">☰</button>
+      <h1>Mi Universidad</h1>
+    </header>
+
+    <aside id="sidebar" class="sidebar">
+      <nav>
+        <ul>
+          <li><a href="#" data-route="home">Inicio</a></li>
+          <li><a href="#" data-route="materias">Materias</a></li>
+          <li><a href="#" data-route="horarios">Horarios</a></li>
+          <li><a href="#" data-route="perfil">Perfil</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <main id="content" class="content">
+    </main>
+
+    <footer class="app-footer">Universidad XYZ – 2025</footer>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

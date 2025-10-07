@@ -1,0 +1,5 @@
+[
+  {"codigo":"MAT101","nombre":"Cálculo I","profesor":"Dr. Pérez"},
+  {"codigo":"FIS101","nombre":"Física I","profesor":"Dra. Gómez"},
+  {"codigo":"INF201","nombre":"Estructuras de Datos","profesor":"Ing. Martínez"}
+]
